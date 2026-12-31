@@ -109,6 +109,12 @@
       "skillPath": "skills/remove-animations/SKILL.md",
       "computedHash": "5d738305c722c25e054a9e3b67e68d4429617d9fbae4bc8861b73cc25c8ba84c"
     },
+    "reverse-api-engineer": {
+      "source": "kalil0321/reverse-api-engineer",
+      "sourceType": "github",
+      "skillPath": "skills/reverse-api-engineer/SKILL.md",
+      "computedHash": "3db84bb70eb0b063e525d72c10c377cd78c6699e2869bcf6c7db952129143c5c"
+    },
     "review-animations": {
       "source": "emilkowalski/skills",
       "sourceType": "github",
